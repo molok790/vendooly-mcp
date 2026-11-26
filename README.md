@@ -4,6 +4,7 @@
 [![MCP endpoint](https://img.shields.io/badge/MCP-remote%20%C2%B7%20streamable%20HTTP-071A3D)](#endpoint)
 [![Auth](https://img.shields.io/badge/auth-OAuth%202.1-FF7A1A)](docs/security.md)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.vendooly%2Fvendooly-24105A)](https://registry.modelcontextprotocol.io/v0/servers?search=vendooly)
+[![Vendooly MCP connector](https://glama.ai/mcp/connectors/com.vendooly/vendooly/badges/score.svg)](https://glama.ai/mcp/connectors/com.vendooly/vendooly)
 [![Docs license](https://img.shields.io/badge/docs-CC%20BY%204.0-5B6275)](LICENSE)
 
 Vendooly is a **remote MCP server** that connects the AI assistant you already use (ChatGPT or Claude) to your Amazon seller account: **Seller Central through the official Selling Partner API (SP-API) and Amazon Ads through the official Amazon Ads API**.
