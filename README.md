@@ -42,7 +42,7 @@ Remote server, streamable HTTP transport, OAuth 2.1. Your client discovers the a
 
 Before connecting an assistant you need a Vendooly account with at least one Amazon seller account authorized:
 
-1. Sign up at https://vendooly.com/signup.html (14-day free trial).
+1. Sign up at https://vendooly.com/signup.html (7-day free trial, no card required).
 2. In the app, connect Seller Central with Amazon's official OAuth. One authorization covers all marketplaces of a region (EU, NA, FE).
 3. Optionally connect Amazon Ads: it is a separate authorization.
 
@@ -116,7 +116,7 @@ More prompts, grouped by area: [docs/prompts.md](docs/prompts.md). A library of 
 
 ## Pricing
 
-14-day free trial of the full Seller + Ads plan. Free under €2,000/month of Amazon revenue. Seller from €39/month, Seller + Ads from €59/month, + VAT; the price follows your 30-day Amazon revenue band. Current prices and details: **https://vendooly.com/pricing.html**.
+7-day free trial of the full Seller + Ads plan, no card required. Seller or Ads from €39/month, Seller + Ads from €59/month, + VAT; paid pricing follows your 30-day Amazon revenue band. There is no permanent free tier. Current prices and details: **https://vendooly.com/pricing.html**.
 
 ## FAQ
 
@@ -162,7 +162,7 @@ Vendooly è un **server MCP remoto** che collega ChatGPT e Claude al tuo seller 
 - Claude: Impostazioni → Connettori → *Aggiungi connettore personalizzato* → incolla l'URL → autorizza
 - ChatGPT: Impostazioni → Connettori / App → *Crea* → incolla l'URL, autenticazione OAuth → autorizza
 - Catalogo strumenti corrente via `tools/list`; la visibilità autenticata dipende da scope, piano, permessi e piattaforme collegate
-- Prova gratuita di 14 giorni; gratis sotto 2.000€/mese di fatturato Amazon. Prezzi: https://vendooly.com/pricing.html
+- Prova gratuita di 7 giorni, senza carta; poi piani a pagamento da 39€/mese + IVA, in base al fatturato Amazon degli ultimi 30 giorni. Prezzi: https://vendooly.com/pricing.html
 - Guida in italiano: https://vendooly.com/guida.html · Wiki: https://vendooly.com/wiki/
 - Contatto: hello@vendooly.com
 
