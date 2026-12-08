@@ -114,6 +114,8 @@ The areas below summarize the documented catalog snapshot, rather than a guarant
 
 Start with the [first-week evaluation guide](docs/first-week.md): three read-only recipes, a repeatable workflow and a subscription decision scorecard.
 
+First-week guide in: [Italiano](docs/first-week.it.md) · [Deutsch](docs/first-week.de.md) · [Français](docs/first-week.fr.md) · [Español](docs/first-week.es.md).
+
 More prompts, grouped by area: [docs/prompts.md](docs/prompts.md). A library of 27 ready prompts in 5 languages is available inside the Vendooly app.
 
 ## Pricing
