@@ -4,7 +4,7 @@ Vendooly is a remote MCP server: in Claude it is added as a **custom connector**
 
 ## Before you start
 
-1. A Vendooly account: https://vendooly.com/signup.html (14-day free trial).
+1. A Vendooly account: https://vendooly.com/signup.html (7-day free trial, no card required).
 2. At least one seller account authorized in the Vendooly app (Marketplaces → choose the region → authorize on Seller Central). For Amazon Ads press **Connect Ads** as well: it is a separate authorization.
 3. A Claude plan that supports custom connectors. If you are in a Claude organization, your admin may need to enable or add the connector.
 
