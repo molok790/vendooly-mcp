@@ -112,6 +112,8 @@ The areas below summarize the documented catalog snapshot, rather than a guarant
 9. *Pause the keywords you just found. Show me the list before doing it.*
 10. *Reprice SKU X to win the Buy Box, never below my floor price. Show me before → after first.*
 
+Start with the [first-week evaluation guide](docs/first-week.md): three read-only recipes, a repeatable workflow and a subscription decision scorecard.
+
 More prompts, grouped by area: [docs/prompts.md](docs/prompts.md). A library of 27 ready prompts in 5 languages is available inside the Vendooly app.
 
 ## Pricing
