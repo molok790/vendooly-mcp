@@ -116,7 +116,12 @@ Start with the [first-week evaluation guide](docs/first-week.md): three read-onl
 
 First-week guide in: [Italiano](docs/first-week.it.md) · [Deutsch](docs/first-week.de.md) · [Français](docs/first-week.fr.md) · [Español](docs/first-week.es.md).
 
-For specialized workflows: [Amazon agency multi-client weekly review](docs/agency-workflows.md) · [Vendor Central purchase order review](docs/vendor-workflows.md).
+For specialized workflows, choose your language:
+
+| Workflow | EN | IT | DE | FR | ES |
+| --- | --- | --- | --- | --- | --- |
+| Amazon agency multi-client weekly review | [English](docs/agency-workflows.md) | [Italiano](docs/agency-workflows.it.md) | [Deutsch](docs/agency-workflows.de.md) | [Français](docs/agency-workflows.fr.md) | [Español](docs/agency-workflows.es.md) |
+| Vendor Central purchase order review | [English](docs/vendor-workflows.md) | [Italiano](docs/vendor-workflows.it.md) | [Deutsch](docs/vendor-workflows.de.md) | [Français](docs/vendor-workflows.fr.md) | [Español](docs/vendor-workflows.es.md) |
 
 More prompts, grouped by area: [docs/prompts.md](docs/prompts.md). A library of 27 ready prompts in 5 languages is available inside the Vendooly app.
 
