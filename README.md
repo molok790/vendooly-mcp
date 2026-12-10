@@ -123,6 +123,19 @@ For specialized workflows, choose your language:
 | Amazon agency multi-client weekly review | [English](docs/agency-workflows.md) | [Italiano](docs/agency-workflows.it.md) | [Deutsch](docs/agency-workflows.de.md) | [Français](docs/agency-workflows.fr.md) | [Español](docs/agency-workflows.es.md) |
 | Vendor Central purchase order review | [English](docs/vendor-workflows.md) | [Italiano](docs/vendor-workflows.it.md) | [Deutsch](docs/vendor-workflows.de.md) | [Français](docs/vendor-workflows.fr.md) | [Español](docs/vendor-workflows.es.md) |
 
+### Activation and practical decision worksheets
+
+If your first connection has not produced a useful answer, use the read-only troubleshooting checklist: [EN](docs/connection-troubleshooting.md) · [IT](docs/connection-troubleshooting.it.md) · [DE](docs/connection-troubleshooting.de.md) · [FR](docs/connection-troubleshooting.fr.md) · [ES](docs/connection-troubleshooting.es.md).
+
+Each worksheet below focuses on a different operational decision. Sample rows are illustrative, not customer results. No Amazon changes are required.
+
+| Decision | Guide |
+| --- | --- |
+| Should I raise a Sponsored Products budget? | [Budget pacing review](docs/sp-budget-pacing.md) |
+| What evidence explains an inactive listing? | [Listing recovery checklist](docs/listing-recovery.md) |
+| Is an FBA inbound difference still unresolved? | [Inbound reconciliation worksheet](docs/fba-inbound-review.md) |
+| Is a Buy Box repricing proposal within my floor? | [Price floor decision worksheet](docs/buy-box-margin-review.md) |
+
 More prompts, grouped by area: [docs/prompts.md](docs/prompts.md). A library of 27 ready prompts in 5 languages is available inside the Vendooly app.
 
 ## Pricing
