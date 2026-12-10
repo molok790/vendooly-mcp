@@ -42,7 +42,7 @@ Remote server, streamable HTTP transport, OAuth 2.1. Your client discovers the a
 
 Before connecting an assistant you need a Vendooly account with at least one Amazon seller account authorized:
 
-1. Sign up at https://vendooly.com/signup.html (7-day free trial, no card required).
+1. [Sign up](https://vendooly.com/signup.html?lang=en&utm_source=github&utm_medium=docs&utm_campaign=activation&utm_content=20261210-readme-en) (7-day free trial, no card required).
 2. In the app, connect Seller Central with Amazon's official OAuth. One authorization covers all marketplaces of a region (EU, NA, FE).
 3. Optionally connect Amazon Ads: it is a separate authorization.
 
