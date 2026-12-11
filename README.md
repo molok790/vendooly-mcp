@@ -135,6 +135,7 @@ Each worksheet below focuses on a different operational decision. Sample rows ar
 | What evidence explains an inactive listing? | [Listing recovery checklist](docs/listing-recovery.md) |
 | Is an FBA inbound difference still unresolved? | [Inbound reconciliation worksheet](docs/fba-inbound-review.md) |
 | Is a Buy Box repricing proposal within my floor? | [Price floor decision worksheet](docs/buy-box-margin-review.md) |
+| Which account-health issues need human review? | [EN](docs/account-health-review.md) · [IT](docs/account-health-review.it.md) · [DE](docs/account-health-review.de.md) · [FR](docs/account-health-review.fr.md) · [ES](docs/account-health-review.es.md) |
 
 More prompts, grouped by area: [docs/prompts.md](docs/prompts.md). A library of 27 ready prompts in 5 languages is available inside the Vendooly app.
 
