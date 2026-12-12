@@ -131,6 +131,7 @@ Each worksheet below focuses on a different operational decision. Sample rows ar
 
 | Decision | Guide |
 | --- | --- |
+| Is this supplier offer ready for a sourcing decision? | [Reseller sourcing decision](docs/reseller-first-decision.md) |
 | Should I raise a Sponsored Products budget? | [Budget pacing review](docs/sp-budget-pacing.md) |
 | What evidence explains an inactive listing? | [Listing recovery checklist](docs/listing-recovery.md) |
 | Is an FBA inbound difference still unresolved? | [Inbound reconciliation worksheet](docs/fba-inbound-review.md) |
