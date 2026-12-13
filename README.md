@@ -11,7 +11,7 @@ Vendooly is a **remote MCP server** that connects the AI assistant you already u
 
 You ask in plain language: why did sales drop this week, which SKUs will stock out, which keywords spend without selling, where did I lose the Buy Box. The assistant reads your real data through Vendooly and, when you ask it to act, prepares the change and waits for your OK.
 
-**Vendooly is not an AI of its own and not another dashboard.** It is the action layer between your AI and Amazon: defined, bounded tools, official APIs, human approval before every write.
+**Vendooly is an AI operating layer for ecommerce, not an AI model of its own.** Start with Amazon Seller, Vendor and Ads workflows: ask your existing assistant, review operational cockpits and exceptions, and keep supported changes under human approval. Available tools and workflows depend on your connection.
 
 > This repository contains **documentation only**. The Vendooly service is proprietary and hosted by Vendooly S.r.l.; there is nothing to install or self-host.
 
@@ -131,6 +131,7 @@ Each worksheet below focuses on a different operational decision. Sample rows ar
 
 | Decision | Guide |
 | --- | --- |
+| Which operating exceptions need attention today? | [Daily operating cockpit — prompts in five languages](docs/daily-operating-cockpit.md) |
 | Is this supplier offer ready for a sourcing decision? | [Reseller sourcing decision](docs/reseller-first-decision.md) |
 | Should I raise a Sponsored Products budget? | [Budget pacing review](docs/sp-budget-pacing.md) |
 | What evidence explains an inactive listing? | [Listing recovery checklist](docs/listing-recovery.md) |
@@ -182,7 +183,7 @@ The server is proprietary and hosted. This repository documents how to connect a
 
 ## In breve (IT)
 
-Vendooly è un **server MCP remoto** che collega ChatGPT e Claude al tuo seller account Amazon: Seller Central con le **API ufficiali SP-API** e Amazon Ads con le **API ufficiali Amazon Ads**. Non è un'IA proprietaria né una dashboard: usa l'IA che già usi. **L'IA prepara, tu approvi**: ogni modifica (prezzi, stock, listing, bid, budget, stato campagne) mostra l'anteprima prima → dopo e parte solo con la tua conferma esplicita.
+Vendooly è un **server MCP remoto** che collega ChatGPT e Claude al tuo seller account Amazon: Seller Central con le **API ufficiali SP-API** e Amazon Ads con le **API ufficiali Amazon Ads**. È uno strato operativo per l'e-commerce che usa l'IA che già utilizzi: workflow Amazon, cockpit ed eccezioni da verificare, secondo gli strumenti disponibili per il tuo collegamento. **L'IA prepara, tu approvi**: ogni modifica (prezzi, stock, listing, bid, budget, stato campagne) mostra l'anteprima prima → dopo e parte solo con la tua conferma esplicita.
 
 - Endpoint: `https://mcp.vendooly.com/mcp` (remoto, streamable HTTP, OAuth 2.1)
 - Claude: Impostazioni → Connettori → *Aggiungi connettore personalizzato* → incolla l'URL → autorizza
