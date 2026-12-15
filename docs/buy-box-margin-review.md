@@ -24,6 +24,30 @@ A seller-defined floor must account for the relevant tax basis, product cost, sh
 
 Ask for a preview with selected SKU, current and proposed price, floor, currency, rationale, constraints and rollback price. Review the intended seller and marketplace. Approve only the exact proposed changes you wish to apply. A price change does not guarantee Featured Offer eligibility or winning it.
 
+## When a price guard blocks the proposal
+
+A commercially sensible price is not necessarily an executable change. Vendooly can reject an excessive price delta even after human review. Keep the guard in place: do not split the change into several smaller updates to get around it.
+
+Example (fictional amounts, same currency and price basis): current price €40, proposed price €66, absolute change 65%. A €35 commercial floor is satisfied, but a hypothetical 50% guard would reject the proposal. Mark it **blocked**, not approved. The actual configured limit and server decision prevail.
+
+| Evidence | What to record |
+| --- | --- |
+| Identity | Organization, authorized seller, marketplace, SKU, condition |
+| Current price | Live offer and last known snapshot, timestamps, currency, shipping/tax basis |
+| Target | Proposed exact price, commercial floor, absolute percentage change |
+| Guard | Exact sanitized rejection message; no retry or write if evidence is missing |
+| Handoff | Request supported review through hello@vendooly.com; never send credentials or customer data |
+
+A supported exception is not guaranteed. Do not claim a price change succeeded until an authorized post-change read confirms the exact price in the intended marketplace.
+
+### Read-only prompt — five languages
+
+- EN: Compare the current price and proposed price for each selected marketplace; show timestamps, currencies, floors, absolute percentage change and any missing evidence. If a protection blocks a change, stop and explain it; do not retry, split or write.
+- IT: Confronta prezzo attuale e proposto per ogni marketplace selezionato; mostra date, valute, soglie minime, variazione percentuale assoluta e dati mancanti. Se interviene una protezione, fermati e spiegala; non riprovare, suddividere o scrivere.
+- DE: Vergleiche aktuellen und vorgeschlagenen Preis je ausgewähltem Marketplace; zeige Zeitstempel, Währung, Preisuntergrenze, absolute prozentuale Änderung und fehlende Daten. Bei einer Schutzsperre stoppen und erklären, nicht erneut versuchen, aufteilen oder schreiben.
+- FR: Compare les prix actuels et proposés par marketplace sélectionnée, avec dates, devises, prix planchers, variation absolue en pourcentage et données manquantes. Si une protection bloque la modification, arrête-toi et explique-la, sans réessayer, fractionner ni écrire.
+- ES: Compara el precio actual y el propuesto por marketplace seleccionado; muestra fechas, divisas, precios mínimos, variación porcentual absoluta y datos que falten. Si una protección bloquea el cambio, detente y explícalo; no reintentes, dividas ni escribas.
+
 Record the observed outcome and estimated contribution after the change; compare to the decision without repricing. This is an evaluation method, not financial or commercial performance evidence.
 
 [First-week guide](first-week.md) · [Security](security.md) · [Current pricing](https://vendooly.com/pricing.html)
