@@ -137,14 +137,14 @@ Each worksheet below focuses on a different operational decision. Sample rows ar
 | What evidence explains an inactive listing? | [Listing recovery checklist](docs/listing-recovery.md) |
 | Is a new listing or existing-ASIN offer ready for validation? | [Listing upload preflight — five languages](docs/listing-upload-preflight.md) |
 | Is an FBA inbound difference still unresolved? | [Inbound reconciliation worksheet](docs/fba-inbound-review.md) |
-| Is a Buy Box repricing proposal within my floor? | [Price floor decision worksheet](docs/buy-box-margin-review.md) |
+| Is a Buy Box repricing proposal within my floor? | [Price floor decision and blocked-change review](docs/buy-box-margin-review.md) |
 | Which account-health issues need human review? | [EN](docs/account-health-review.md) · [IT](docs/account-health-review.it.md) · [DE](docs/account-health-review.de.md) · [FR](docs/account-health-review.fr.md) · [ES](docs/account-health-review.es.md) |
 
 More prompts, grouped by area: [docs/prompts.md](docs/prompts.md). A library of 27 ready prompts in 5 languages is available inside the Vendooly app.
 
 ## Pricing
 
-7-day free trial of the full Seller + Ads plan, no card required. Seller or Ads from €39/month, Seller + Ads from €59/month, + VAT; paid pricing follows your 30-day Amazon revenue band. There is no permanent free tier. Current prices and details: **https://vendooly.com/pricing.html**.
+The service is subscription-based, with a trial and paid pricing based on your Amazon revenue band. Check the current trial terms, available packages and prices (excluding VAT) on **https://vendooly.com/pricing.html** before subscribing.
 
 ## FAQ
 
@@ -190,7 +190,7 @@ Vendooly è un **server MCP remoto** che collega ChatGPT e Claude al tuo seller 
 - Claude: Impostazioni → Connettori → *Aggiungi connettore personalizzato* → incolla l'URL → autorizza
 - ChatGPT: Impostazioni → Connettori / App → *Crea* → incolla l'URL, autenticazione OAuth → autorizza
 - Catalogo strumenti corrente via `tools/list`; la visibilità autenticata dipende da scope, piano, permessi e piattaforme collegate
-- Prova gratuita di 7 giorni, senza carta; poi piani a pagamento da 39€/mese + IVA, in base al fatturato Amazon degli ultimi 30 giorni. Prezzi: https://vendooly.com/pricing.html
+- Servizio in abbonamento, con prova e piani a pagamento in base alla fascia di fatturato Amazon. Condizioni di prova, pacchetti disponibili e prezzi correnti: https://vendooly.com/pricing.html
 - Guida in italiano: https://vendooly.com/guida.html · Wiki: https://vendooly.com/wiki/
 - Contatto: hello@vendooly.com
 
