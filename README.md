@@ -134,6 +134,7 @@ Each worksheet below focuses on a different operational decision. Sample rows ar
 | Which operating exceptions need attention today? | [Daily operating cockpit — prompts in five languages](docs/daily-operating-cockpit.md) |
 | Is this supplier offer ready for a sourcing decision? | [Reseller sourcing decision](docs/reseller-first-decision.md) |
 | Should I raise a Sponsored Products budget? | [Budget pacing review](docs/sp-budget-pacing.md) |
+| Should I exclude a Sponsored Products search query? | [Negative keyword decision preflight — five languages](docs/sp-negative-keyword-preflight.md) |
 | What evidence explains an inactive listing? | [Listing recovery checklist](docs/listing-recovery.md) |
 | Is a new listing or existing-ASIN offer ready for validation? | [Listing upload preflight — five languages](docs/listing-upload-preflight.md) |
 | Is an FBA inbound difference still unresolved? | [Inbound reconciliation worksheet](docs/fba-inbound-review.md) |
