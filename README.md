@@ -134,6 +134,7 @@ Each worksheet below focuses on a different operational decision. Sample rows ar
 | Which operating exceptions need attention today? | [Daily operating cockpit — prompts in five languages](docs/daily-operating-cockpit.md) |
 | Is this supplier offer ready for a sourcing decision? | [Reseller sourcing decision](docs/reseller-first-decision.md) |
 | Should I raise a Sponsored Products budget? | [Budget pacing review](docs/sp-budget-pacing.md) |
+| Are Ads results zero or missing? | [Ads evidence review — five languages](docs/ads-evidence-review.md) |
 | Is a Sponsored Products campaign ready to build? | [Campaign build preflight — five languages](docs/sp-campaign-build-preflight.md) |
 | Should I exclude a Sponsored Products search query? | [Negative keyword decision preflight — five languages](docs/sp-negative-keyword-preflight.md) |
 | What evidence explains an inactive listing? | [Listing recovery checklist](docs/listing-recovery.md) |
