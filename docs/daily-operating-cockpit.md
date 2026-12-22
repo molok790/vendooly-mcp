@@ -41,6 +41,35 @@ Discover `list_cockpit_widgets` to see the allowed widgets and thresholds. Ask f
 
 To make this a daily routine, reuse the read-only prompt in your own supported assistant's scheduling feature, if available. The scheduling feature belongs to the assistant; the connector does not guarantee scheduling in every client.
 
+## 07:00 — morning exception report (optional, read-only)
+
+A sourcing tool can help you choose what to buy; the next question is what needs attention in the seller account you already operate. Start with one authorized seller–marketplace combination. Use the morning report as an exception list, not a substitute for Seller Central.
+
+1. Connect the relevant Seller and Ads scopes using the [Claude connection guide](connect-claude.md) or [ChatGPT connection guide](connect-chatgpt.md). Discover the read-only tools available to your connection.
+2. Run the prompt manually first. Specify seller, marketplace, date, time zone and the comparison window. Keep source coverage and data freshness visible.
+3. If the assistant supports scheduled tasks **and** can use the authorized MCP connector during those tasks, schedule the same read-only prompt for 07:00 in the chosen time zone. Scheduling is a separate assistant capability. Test that a real scheduled run completes; otherwise use a manual reminder.
+4. Verify each exception against its source before acting. A missing metric is unknown, not zero. Do not invent the IPI score or numeric Account Health Rating (AHR); report them only if a verified authorized source actually supplies them. A listing restriction or missing approval is not automatically removable; use Seller Central for Amazon's approval process.
+
+**EN:** Using only my authorized Vendooly connection, select the seller and marketplace explicitly. Build a read-only morning report: available account-health signals, inactive listings and issues, own offer and Buy Box context with timestamps, sellable FBA stock and inbound risk, and Sponsored Products spend, attributed sales and ACoS for a comparable window. Separate missing data from zero; do not invent IPI, AHR or historical changes without evidence. If approval or restriction information is unavailable, state that and refer me to Seller Central. Give me at most three prioritized decisions with source, date and next check. Do not execute changes.
+
+**IT:** Usa solo il mio collegamento Vendooly autorizzato, selezionando seller e marketplace. Prepara un report mattutino in sola lettura: segnali di salute del seller account disponibili, listing inattivi e problemi, offerta propria e Buy Box con data, stock FBA vendibile e rischio esaurimento, spesa e vendite attribuite Sponsored Products con ACoS su finestre confrontabili. Distingui zero da dato mancante; non inventare IPI, AHR o variazioni storiche senza evidenze. Se restrizioni o approvazioni non sono verificabili, indicami il controllo da fare in Seller Central. Massimo tre decisioni prioritarie, con fonte, data e verifica successiva. Non applicare modifiche.
+
+**DE:** Nutze nur meine autorisierte Vendooly-Verbindung und wähle Verkäufer und Marktplatz eindeutig aus. Erstelle einen morgendlichen Bericht im Lesemodus: verfügbare Kontozustandssignale, inaktive Angebote und Probleme, eigenes Angebot und Buy Box mit Zeitstempel, verkaufbarer FBA-Bestand und Bestandsrisiken sowie Ausgaben, zugeordnete Umsätze und ACoS für vergleichbare Sponsored-Products-Zeiträume. Unterscheide Nullwerte von fehlenden Daten; erfinde keine IPI- oder AHR-Werte und keine historischen Änderungen. Wenn Freigaben oder Einschränkungen nicht verifizierbar sind, verweise auf Seller Central. Höchstens drei priorisierte Entscheidungen mit Quelle, Datum und nächster Prüfung. Keine Änderungen ausführen.
+
+**FR:** Utilise uniquement ma connexion Vendooly autorisée et identifie le vendeur et la marketplace. Prépare un rapport matinal en lecture seule : signaux de santé disponibles, annonces inactives et anomalies, offre propre et Buy Box avec dates, stock FBA vendable et risques de rupture, dépenses et ventes attribuées Sponsored Products avec ACoS sur des périodes comparables. Distingue zéro et donnée manquante ; n'invente ni IPI ni AHR, ni évolution historique sans preuve. Si les restrictions ou autorisations ne sont pas vérifiables, indique le contrôle à effectuer dans Seller Central. Trois décisions prioritaires maximum, avec source, date et prochaine vérification. N'exécute aucune modification.
+
+**ES:** Usa solo mi conexión Vendooly autorizada e identifica el vendedor y el marketplace. Prepara un informe matinal de solo lectura: señales disponibles del estado de la cuenta de vendedor, listings inactivos e incidencias, oferta propia y Buy Box con fecha, inventario FBA vendible y riesgo de rotura de stock, gasto y ventas atribuidas de Sponsored Products con ACoS en periodos comparables. Distingue cero de dato ausente; no inventes IPI, AHR ni cambios históricos sin evidencia. Si no puedes comprobar restricciones o autorizaciones, indica qué revisar en Seller Central. Hasta tres decisiones prioritarias, con fuente, fecha y siguiente comprobación. No ejecutes cambios.
+
+### Synthetic decision examples
+
+| Signal | Evidence | Next decision |
+| --- | --- | --- |
+| Offer unavailable | Recorded stock 42, own offer not buyable; listing issues not checked | Inspect listing and sellable availability; do not change Ads or price yet |
+| Ads data gap | €58 reported spend; attributed sales missing; coverage 4/7 days | ACoS unknown; reconcile coverage and live status |
+| FBA stock risk | 24 sellable units, estimated 8 sold per day, expected lead time 10 days | Estimated cover 3 days; verify inbound and demand before proposing replenishment |
+
+These examples are entirely fictional. A scheduled report must not silently write to Amazon, change a cockpit, or promise that an approval can be granted. A report that cannot establish its source should explicitly say so.
+
 ## Evaluate the trial
 
 After three real reviews, compare the time required with your existing process and record the exceptions you could verify, the missing data and any decisions you could confidently make. This is your own evidence for a subscription decision; there is no promised time saving or financial result.
