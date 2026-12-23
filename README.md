@@ -132,6 +132,7 @@ Each worksheet below focuses on a different operational decision. Sample rows ar
 | Decision | Guide |
 | --- | --- |
 | Which operating exceptions need attention today? | [Daily operating cockpit — prompts in five languages](docs/daily-operating-cockpit.md) |
+| Does another tool cover my Amazon workflow better? | [Read-only matched-workflow comparison — IT/EN](docs/compare-amazon-workflows.md) |
 | Is this supplier offer ready for a sourcing decision? | [Reseller sourcing decision](docs/reseller-first-decision.md) |
 | Should I raise a Sponsored Products budget? | [Budget pacing review](docs/sp-budget-pacing.md) |
 | Are Ads results zero or missing? | [Ads evidence review — five languages](docs/ads-evidence-review.md) |
