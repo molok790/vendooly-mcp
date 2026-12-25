@@ -141,6 +141,7 @@ Each worksheet below focuses on a different operational decision. Sample rows ar
 | What evidence explains an inactive listing? | [Listing recovery checklist](docs/listing-recovery.md) |
 | Is a new listing or existing-ASIN offer ready for validation? | [Listing upload preflight — five languages](docs/listing-upload-preflight.md) |
 | Is an FBA inbound difference still unresolved? | [Inbound reconciliation worksheet](docs/fba-inbound-review.md) |
+| Was an FBM order delivered within its promise? | [Delivery evidence exercise — IT/EN](docs/fbm-delivery-evidence.md) |
 | Is a Buy Box repricing proposal within my floor? | [Price floor decision and blocked-change review](docs/buy-box-margin-review.md) |
 | Which account-health issues need human review? | [EN](docs/account-health-review.md) · [IT](docs/account-health-review.it.md) · [DE](docs/account-health-review.de.md) · [FR](docs/account-health-review.fr.md) · [ES](docs/account-health-review.es.md) |
 
