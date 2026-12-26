@@ -125,6 +125,8 @@ For specialized workflows, choose your language:
 
 ### Activation and practical decision worksheets
 
+- **Italian interactive calculator:** [ACoS and unit contribution under cost stress](docs/ads-contribution-calculator.it.html) — download and open locally; manual inputs, fictional defaults, no API access or data transmission. Includes a read-only follow-on prompt.
+
 If your first connection has not produced a useful answer, use the read-only troubleshooting checklist: [EN](docs/connection-troubleshooting.md) · [IT](docs/connection-troubleshooting.it.md) · [DE](docs/connection-troubleshooting.de.md) · [FR](docs/connection-troubleshooting.fr.md) · [ES](docs/connection-troubleshooting.es.md).
 
 Each worksheet below focuses on a different operational decision. Sample rows are illustrative, not customer results. No Amazon changes are required.
